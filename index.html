@@ -144,6 +144,28 @@ footer {
   .logo-img { width: 110px; height: 110px; }
   header { padding-top: 10px; }
 }
+.logo-container { position: relative; }
+.new-star {
+  position: absolute;
+  top: 50%;
+  left: calc(50% + 68px);
+  width: 112px;
+  height: 112px;
+  margin-top: -56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 10px;
+  line-height: 1.25;
+  font-weight: 800;
+  color: #1f1300;
+  background: #fde047;
+  clip-path: polygon(50% 0,60% 13%,75% 7%,78% 22%,93% 25%,87% 40%,100% 50%,87% 60%,93% 75%,78% 78%,75% 93%,60% 87%,50% 100%,40% 87%,25% 93%,22% 78%,7% 75%,13% 60%,0 50%,13% 40%,7% 25%,22% 22%,25% 7%,40% 13%);
+  animation: blink 1.2s ease-in-out infinite;
+}
+@keyframes blink { 50% { opacity: .25; } }
+@media (prefers-reduced-motion: reduce) { .new-star { animation: none; } }
 </style>
 </head>
 <body>
@@ -152,6 +174,7 @@ footer {
   <div class="logo-container">
     <!-- Verdiğiniz logo (Aynı klasöre logo.jpg adıyla koyabilirsiniz) -->
     <img src="logo.jpg" alt="FC AYKIN" class="logo-img">
+    <div class="new-star">YENİ OYUN<br>ÇIKTI!<br>AŞAĞIYA<br>BAK 👇</div>
   </div>
   <h1>FC AYKIN OYUN MERKEZİ</h1>
   <p>Oyununu seç ve hemen oyna.</p>
